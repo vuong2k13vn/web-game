@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
-<title>Game của tôi</title>
+<title>🎮 Kho Game Của Tôi</title>
 
 <style>
 body {
@@ -12,59 +12,125 @@ body {
     text-align: center;
 }
 
-.container {
-    margin-top: 50px;
+h1 {
+    margin-top: 30px;
 }
 
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px;
+}
+
+/* CARD GAME */
 .card {
     background: #1e293b;
-    padding: 20px;
+    padding: 15px;
     border-radius: 15px;
-    width: 300px;
-    margin: auto;
-    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    width: 250px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    transition: 0.3s;
 }
 
-img {
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* ẢNH */
+.card img {
     width: 100%;
     border-radius: 10px;
 }
 
+/* TÊN GAME */
+.card h2 {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+/* MÔ TẢ */
+.card p {
+    font-size: 14px;
+    color: #cbd5f5;
+}
+
+/* NÚT */
 button {
-    margin-top: 15px;
-    padding: 10px 20px;
+    margin-top: 10px;
+    padding: 10px;
+    width: 100%;
     border: none;
     border-radius: 10px;
     background: #22c55e;
     color: white;
-    font-size: 16px;
+    font-size: 15px;
     cursor: pointer;
 }
 
 button:hover {
     background: #16a34a;
 }
+
+/* DOWNLOAD COUNT */
+.download {
+    margin-top: 5px;
+    font-size: 13px;
+    color: #94a3b8;
+}
 </style>
 
 </head>
+
 <body>
 
+<h1>🎮 KHO GAME VIP 😎</h1>
+
 <div class="container">
-    <h1>🎮 GAME CỦA TÔI</h1>
 
+    <!-- GAME 1 -->
     <div class="card">
-        <img src="Aerofly.png" alt="game">
+        <img src="Aerofly.png">
 
-        <h2>🔥 Aerofly FS 2023</h2>
+        <h2>✈️ Aerofly FS 2023</h2>
+        <p>Game máy bay siêu đẹp!</p>
 
-        <p>Game máy bay tải miễn phí 😎</p>
+        <div class="download">⬇️ 12,542 lượt tải</div>
 
-        <!-- LINK TẢI -->
         <a href="https://drive.google.com/uc?export=download&id=1x3141TqUUdhXjlgtkreHQey2luK0Icsi" target="_blank">
             <button>⬇️ Tải Game</button>
         </a>
-
     </div>
+
+    <!-- GAME 2 -->
+    <div class="card">
+        <img src="minecraft.png">
+
+        <h2>🧱 Minecraft</h2>
+        <p>Sinh tồn huyền thoại!</p>
+
+        <div class="download">⬇️ 99,999 lượt tải</div>
+
+        <a href="#">
+            <button>⬇️ Tải Game</button>
+        </a>
+    </div>
+
+    <!-- GAME 3 -->
+    <div class="card">
+        <img src="horror.png">
+
+        <h2>👻 Horror Game</h2>
+        <p>Game kinh dị do bạn làm 😈</p>
+
+        <div class="download">⬇️ 666 lượt tải</div>
+
+        <a href="#">
+            <button>⬇️ Tải Game</button>
+        </a>
+    </div>
+
 </div>
 
 </body>
